@@ -1,0 +1,5 @@
+# Keep this portfolio repo lightweight
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
