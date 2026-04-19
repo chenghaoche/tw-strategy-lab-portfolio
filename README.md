@@ -1,3 +1,4 @@
+這份 repo 是我在準備券商自營部 / 市場研究 / 投資研究實習方向時，所整理的公開版研究作品集，用來展示我在台股訊號研究、資料驗證與研究輸出上的實作能力。
 # 台股訊號研究作品集｜Taiwan Equity Signal Research Workflow
 
 > **作品集公開版 / Portfolio Edition**  
