@@ -8,7 +8,7 @@ for each ticker in research universe:
     determine whether price has moved through a multi-stage structure:
         stage 1: impulse / trend leg
         stage 2: correction
-        stage 3: repair attempt / consolidation
+        stage 3: consolidation / structure review
         stage 4: candidate trigger review
 
     if a candidate trigger appears:
