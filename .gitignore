@@ -1,5 +1,23 @@
-# Keep this portfolio repo lightweight
+# OS
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.env
+
+# Logs & temp
+*.log
+*.tmp
+*.bak

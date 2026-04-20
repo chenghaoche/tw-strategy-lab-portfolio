@@ -1,74 +1,103 @@
-# 台股訊號研究作品集｜Taiwan Equity Signal Research Workflow
+# 台股訊號研究作品集｜Taiwan Equity Signal Research Portfolio
 
-> **作品集公開版 / Portfolio Edition**  
-> 這個 repository 主要用來展示我在 **台股市場研究、投資研究實習、自營部研究助理方向** 所累積的研究流程、資料稽核能力、規則驗證習慣與成果呈現方式。  
-> This public version intentionally **does not** include proprietary trading rules, exact thresholds, executable screening scripts, private datasets, or production alpha logic.
+以台股日線訊號研究為主軸的公開作品集，記錄從資料處理、訊號驗證、個案稽核到結果整理的研究流程。
 
-## 這個專案想呈現什麼
+<p align="center">
+  <img src="assets/images/research_workflow_overview.svg" alt="Research Workflow Overview" width="860"/>
+</p>
 
-這份公開版不是要展示「一套可直接拿去交易的完整策略」，而是要展示我在研究過程中具備的能力：
+---
 
-- 將台股日線研究拆成 **多階段 workflow** 來做系統化分析
-- 針對候選訊號做 **逐案驗證**，而不是只看第一版回測結果
-- 比對不同資料來源，追查為什麼同一檔股票 / 同一天會出現不同結論
-- 把研究流程從「候選 setup → 驗證 → 後續 MFE 檢查 → 匯出報表」整理成可重複使用的架構
-- 將結果整理成 **Excel / dashboard 形式**，方便研究討論與後續檢討
+## 這份作品集展示什麼
 
-## 公開版的範圍（Scope of the public version）
+| 能力面向 | 說明 |
+|---|---|
+| **研究流程設計** | 將市場想法拆成多個可驗證的研究階段，系統化推進 |
+| **驗證與修正** | 逐項診斷規則副作用，不以首版回測結果為終點 |
+| **資料稽核** | 跨資料來源比對、除權還原污染追查、邊界個案逐一核實 |
+| **問題拆解** | 能區分「資料問題」與「邏輯問題」，避免用錯誤的方式修正對的規則 |
+| **成果整理** | 將研究輸出整理成可供討論與回頭檢討的 Excel / 報表形式 |
 
-這份 repo 主要展示：
+---
 
-- **市場研究流程 / research process**
-- **debug 與驗證紀律 / debugging discipline**
-- **資料品質稽核方法 / data audit methodology**
-- **結果整理與視覺化呈現 / reporting & visualization workflow**
+## 精選材料
 
-這份公開版**不是**用來公開完整策略，也不是用來提供 production-ready 的選股腳本。
+**台股訊號研究**
+- [`docs/project_overview.md`](docs/project_overview.md) — 研究框架與整體流程說明
+- [`docs/data_audit_case_studies.md`](docs/data_audit_case_studies.md) — 降敏後的資料稽核案例（三案）
+- [`examples/strategy_pseudocode.md`](examples/strategy_pseudocode.md) — 研究流程的簡化 pseudocode
+- [`docs/portfolio_summary.md`](docs/portfolio_summary.md) — 作品集能力摘要
 
-## 公開版刻意隱藏的內容（Redactions）
+**產業研究輸出**
+- [AI 算力基礎建設全景報告 2026](docs/industry_ai_infra_2026/README.md) — HBM／CXL 記憶體與高速傳輸基礎建設的產業鏈分析
 
-以下內容在公開版中刻意省略：
+---
 
-- 精確進出場門檻（exact entry / exit thresholds）
-- 可直接執行的訊號產生程式（executable screening code）
-- 關鍵參數值與 state transition 細節（proprietary parameter values）
-- 完整股票池與完整研究 universe 邏輯
-- 原始私有資料、資料供應商細節、完整輸出結果
-- 足以還原策略 edge 的完整規則組合
+## 研究流程與稽核案例
 
-## 這份作品集比較適合誰看
+整體流程從日線資料處理出發，經過候選訊號篩選、規則驗證、個案稽核，最後進行進場後路徑分析與報表輸出：
 
-如果你是：
-- 券商自營部 / 投資事業處主管
-- 市場研究 / 投資研究實習面試官
-- 對研究流程與資料驗證能力有興趣的主管
+```
+資料準備與清理
+    ↓
+候選訊號初篩
+    ↓
+規則驗證（跨資料來源比對 / 條件副作用診斷）
+    ↓
+個案稽核（異常案例逐一追查）
+    ↓
+進場後路徑分析
+    ↓
+報表輸出與研究討論
+```
 
-你可以從這份 repo 看到：
+研究過程中實際追查出以下三類問題：
 
-- 我如何把一個市場想法轉成可驗證的研究流程
-- 我如何處理資料口徑不一致、除權還原污染、個案誤判等問題
-- 我是否具備將研究輸出整理成可討論、可檢討材料的能力
+- **均線口徑污染**：除權調整導致歷史窗口出現口徑混合，候選訊號被撤銷
+- **跨來源價格差異**：訊號方向本身可能成立，但絕對數值需以可信來源覆蓋；說明「資料錯 ≠ 邏輯錯」
+- **條件觸發過敏**：臨界個案顯示某條件會誤判正常整理震盪，帶出觸發深度的改善方向
 
-## Repository map
+完整案例說明見 [`docs/data_audit_case_studies.md`](docs/data_audit_case_studies.md)。
 
-- `docs/project_overview.md` — 專案定位、研究框架與流程概述
-- `docs/data_audit_case_studies.md` — 降敏後的資料稽核案例
-- `docs/repo_boundaries.md` — 公開版與私有版的邊界說明
-- `docs/portfolio_summary.md` — 這份作品集希望傳達的能力摘要
-- `examples/strategy_pseudocode.md` — 不暴露核心邏輯的簡化 pseudocode
+---
 
-## Underlying private project (not included here)
+## 產業研究輸出｜Industry Research Note
 
-私有版專案中實際使用到的工具包括：
-- Python
-- pandas
-- parquet / local data audit
-- yfinance（資料交叉檢查用途）
-- Excel reporting
-- state-machine style lifecycle modeling
-- signal validation / diagnostic scripts
+<p align="center">
+  <img src="assets/images/industry_ai_infra_cover.svg" alt="AI 算力基礎建設全景報告 2026" width="860"/>
+</p>
 
-## Usage note
+**[AI 算力基礎建設全景報告 2026](docs/industry_ai_infra_2026/README.md)**  
+涵蓋 HBM／HBF 記憶體架構、CXL 高速傳輸基礎建設與 ASIC vs Nvidia 競爭格局，從技術底層建構 AI 硬體的產業鏈投資研究敘事。
 
-這份 repo 是**作品集展示用途**，不是完整策略開源專案。  
-The public version is designed to demonstrate **research discipline, validation thinking, and market-data awareness** — not to distribute a production trading strategy.
+[報告簡介與章節架構](docs/industry_ai_infra_2026/README.md)　·　[HTML 報告全文](docs/industry_ai_infra_2026/index.html)
+
+---
+
+## 檔案說明
+
+```
+tw_strategy_lab_public_portfolio_repo/
+├── README.md
+├── docs/
+│   ├── project_overview.md            ← 研究框架與流程概述
+│   ├── data_audit_case_studies.md     ← 降敏後的資料稽核案例
+│   ├── repo_boundaries.md             ← 公開版邊界說明
+│   ├── portfolio_summary.md           ← 作品集能力摘要
+│   └── industry_ai_infra_2026/
+│       ├── README.md                  ← 產業研究報告簡介
+│       └── index.html                 ← AI 算力基礎建設全景報告全文
+├── examples/
+│   └── strategy_pseudocode.md         ← 簡化版研究流程 pseudocode
+└── assets/images/
+    ├── research_workflow_overview.svg  ← 研究流程圖
+    └── industry_ai_infra_cover.svg    ← 產業研究報告封面卡片
+```
+
+---
+
+## 公開版邊界
+
+這份公開版刻意不包含：精確進出場門檻、可執行的訊號產生程式、關鍵參數值、完整股票池與 universe 邏輯，以及原始私有資料或完整輸出結果。
+
+公開版的目的是展示研究流程與能力，而非散佈策略成品。

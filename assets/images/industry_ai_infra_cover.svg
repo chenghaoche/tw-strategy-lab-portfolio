@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200" font-family="'Helvetica Neue', Arial, 'Segoe UI', sans-serif">
+
+  <!-- Background -->
+  <rect width="800" height="200" fill="#080C18"/>
+
+  <!-- Subtle grid pattern -->
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(0,212,255,0.04)" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="gl1" cx="18%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="rgba(0,212,255,0.09)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <radialGradient id="gl2" cx="88%" cy="65%" r="40%">
+      <stop offset="0%" stop-color="rgba(255,107,53,0.05)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="200" fill="url(#g)"/>
+  <rect width="800" height="200" fill="url(#gl1)"/>
+  <rect width="800" height="200" fill="url(#gl2)"/>
+
+  <!-- Left accent bar -->
+  <rect x="0" y="0" width="3" height="200" fill="#00D4FF"/>
+
+  <!-- Eyebrow -->
+  <text x="26" y="52" font-size="9" fill="#00D4FF" letter-spacing="3" font-family="'Courier New', Courier, monospace">INDUSTRY RESEARCH NOTE  ·  2026</text>
+
+  <!-- Title -->
+  <text x="26" y="96" font-size="30" fill="#E4ECF8" font-weight="700" letter-spacing="0.5">AI 算力基礎建設全景報告</text>
+
+  <!-- Subtitle -->
+  <text x="26" y="122" font-size="13" fill="#6A7A9A" letter-spacing="0.3">記憶體牆  ·  高速傳輸  ·  產業鏈結構分析</text>
+
+  <!-- Tags -->
+  <rect x="26" y="144" width="72" height="22" rx="2" fill="none" stroke="rgba(0,212,255,0.35)" stroke-width="1"/>
+  <text x="62" y="159" text-anchor="middle" font-size="9" fill="#00D4FF" letter-spacing="1" font-family="'Courier New', Courier, monospace">HBM / HBF</text>
+
+  <rect x="106" y="144" width="44" height="22" rx="2" fill="none" stroke="rgba(0,212,255,0.18)" stroke-width="1"/>
+  <text x="128" y="159" text-anchor="middle" font-size="9" fill="#6A7A9A" letter-spacing="1" font-family="'Courier New', Courier, monospace">CXL</text>
+
+  <rect x="158" y="144" width="58" height="22" rx="2" fill="none" stroke="rgba(0,212,255,0.18)" stroke-width="1"/>
+  <text x="187" y="159" text-anchor="middle" font-size="9" fill="#6A7A9A" letter-spacing="1" font-family="'Courier New', Courier, monospace">Retimer</text>
+
+  <rect x="224" y="144" width="84" height="22" rx="2" fill="none" stroke="rgba(0,212,255,0.18)" stroke-width="1"/>
+  <text x="266" y="159" text-anchor="middle" font-size="9" fill="#6A7A9A" letter-spacing="1" font-family="'Courier New', Courier, monospace">Supply Chain</text>
+
+  <rect x="316" y="144" width="68" height="22" rx="2" fill="none" stroke="rgba(0,212,255,0.18)" stroke-width="1"/>
+  <text x="350" y="159" text-anchor="middle" font-size="9" fill="#6A7A9A" letter-spacing="1" font-family="'Courier New', Courier, monospace">Nvidia / ASIC</text>
+
+  <!-- Right: decorative circuit motif -->
+  <circle cx="726" cy="72" r="26" fill="none" stroke="rgba(0,212,255,0.10)" stroke-width="1"/>
+  <circle cx="726" cy="72" r="15" fill="none" stroke="rgba(0,212,255,0.08)" stroke-width="1"/>
+  <circle cx="726" cy="72" r="4"  fill="#00D4FF" opacity="0.25"/>
+  <line x1="726" y1="46" x2="726" y2="36" stroke="rgba(0,212,255,0.15)" stroke-width="1"/>
+  <line x1="752" y1="72" x2="762" y2="72" stroke="rgba(0,212,255,0.15)" stroke-width="1"/>
+  <line x1="726" y1="98" x2="726" y2="108" stroke="rgba(0,212,255,0.15)" stroke-width="1"/>
+  <line x1="700" y1="72" x2="690" y2="72" stroke="rgba(0,212,255,0.15)" stroke-width="1"/>
+
+  <!-- Right: type label -->
+  <text x="772" y="148" text-anchor="end" font-size="9" fill="#6A7A9A" letter-spacing="1.5" font-family="'Courier New', Courier, monospace">EDUCATIONAL · PUBLIC</text>
+  <text x="772" y="163" text-anchor="end" font-size="9" fill="#6A7A9A" letter-spacing="1.5" font-family="'Courier New', Courier, monospace">NOT INVESTMENT ADVICE</text>
+
+</svg>

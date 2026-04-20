@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 175" width="900" height="175" font-family="'Helvetica Neue', Arial, 'Segoe UI', sans-serif">
+
+  <!-- Background -->
+  <rect width="900" height="175" fill="#F8FAFC" rx="10"/>
+
+  <!-- Title -->
+  <text x="450" y="28" text-anchor="middle" font-size="12" fill="#64748B" letter-spacing="0.8">Research Workflow  ·  台股訊號研究流程</text>
+
+  <!-- Separator -->
+  <line x1="46" y1="40" x2="854" y2="40" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Arrowhead marker -->
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,1 L0,7 L7,4 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <!-- Box 1: Data Preparation -->
+  <rect x="46" y="55" width="118" height="68" rx="5" fill="#1E3557"/>
+  <text x="105" y="81" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Data</text>
+  <text x="105" y="96" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Preparation</text>
+  <text x="105" y="112" text-anchor="middle" font-size="9" fill="#93C5FD">資料準備與清理</text>
+
+  <!-- Arrow 1 -->
+  <line x1="165" y1="89" x2="183" y2="89" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Box 2: Candidate Screening -->
+  <rect x="184" y="55" width="118" height="68" rx="5" fill="#1E3557"/>
+  <text x="243" y="81" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Candidate</text>
+  <text x="243" y="96" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Screening</text>
+  <text x="243" y="112" text-anchor="middle" font-size="9" fill="#93C5FD">候選訊號初篩</text>
+
+  <!-- Arrow 2 -->
+  <line x1="303" y1="89" x2="321" y2="89" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Box 3: Rule Validation -->
+  <rect x="322" y="55" width="118" height="68" rx="5" fill="#1E3557"/>
+  <text x="381" y="81" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Rule</text>
+  <text x="381" y="96" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Validation</text>
+  <text x="381" y="112" text-anchor="middle" font-size="9" fill="#93C5FD">規則驗證</text>
+
+  <!-- Arrow 3 -->
+  <line x1="441" y1="89" x2="459" y2="89" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Box 4: Case Audit -->
+  <rect x="460" y="55" width="118" height="68" rx="5" fill="#1E3557"/>
+  <text x="519" y="81" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Case</text>
+  <text x="519" y="96" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Audit</text>
+  <text x="519" y="112" text-anchor="middle" font-size="9" fill="#93C5FD">個案稽核</text>
+
+  <!-- Arrow 4 -->
+  <line x1="579" y1="89" x2="597" y2="89" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Box 5: Post-Signal Review -->
+  <rect x="598" y="55" width="118" height="68" rx="5" fill="#1E3557"/>
+  <text x="657" y="81" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Post-Signal</text>
+  <text x="657" y="96" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Review</text>
+  <text x="657" y="112" text-anchor="middle" font-size="9" fill="#93C5FD">進場後路徑分析</text>
+
+  <!-- Arrow 5 -->
+  <line x1="717" y1="89" x2="735" y2="89" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Box 6: Reporting (slightly lighter shade = endpoint) -->
+  <rect x="736" y="55" width="118" height="68" rx="5" fill="#1A4A7A"/>
+  <text x="795" y="81" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Reporting &amp;</text>
+  <text x="795" y="96" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Visualization</text>
+  <text x="795" y="112" text-anchor="middle" font-size="9" fill="#BAE6FD">報表整理</text>
+
+  <!-- Bottom note -->
+  <text x="450" y="152" text-anchor="middle" font-size="9" fill="#94A3B8">Each stage includes case-level verification and data cross-checking where applicable.</text>
+
+</svg>
