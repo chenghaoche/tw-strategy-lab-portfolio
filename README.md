@@ -70,7 +70,7 @@
 **[AI 算力基礎建設全景報告 2026](docs/industry_ai_infra_2026/README.md)**  
 涵蓋 HBM／HBF 記憶體架構、CXL 高速傳輸基礎建設與 ASIC vs Nvidia 競爭格局，從技術底層建構 AI 硬體的產業鏈投資研究敘事。
 
-[報告簡介與章節架構](docs/industry_ai_infra_2026/README.md)　·　[HTML 報告全文](docs/industry_ai_infra_2026/index.html)
+[報告簡介與章節架構](docs/industry_ai_infra_2026/README.md)
 
 ---
 
